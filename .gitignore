@@ -1,0 +1,60 @@
+# ============================================================
+# .gitignore — SisGest Raízes
+# ============================================================
+
+# Variáveis de ambiente (NUNCA versionar)
+.env
+.env.local
+.env.production
+
+# Dependências Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+
+# Dependências Python
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+env/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Banco de dados local
+*.sqlite
+*.db
+
+# Arquivos de build do frontend (React)
+frontend/build/
+frontend/dist/
+
+# Arquivos de sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDEs e editores
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+logs/
+*.log
+
+# Uploads de arquivos (se houver)
+uploads/
+
+# Cobertura de testes
+coverage/
+.nyc_output/
+
+# Arquivos temporários
+*.tmp
+*.temp
